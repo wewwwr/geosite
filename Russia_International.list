@@ -1,7 +1,7 @@
 # Зеркало международных доменов российского сегмента
 # Источники: V2Fly (category-ru), MetaCubeX, BlackMatrix
-# Обновлено: 2026-12-02 23:41:09 UTC
-# Всего уникальных доменов: 888
+# Обновлено: 2026-12-04 02:45:40 UTC
+# Всего уникальных доменов: 889
 
 # --- Пользовательские домены (Custom) ---
 DOMAIN-SUFFIX,ru
@@ -481,6 +481,7 @@ DOMAIN-SUFFIX,ozonru.eu
 DOMAIN-SUFFIX,ozonru.me
 DOMAIN-SUFFIX,ozonusercontent.com
 DOMAIN-SUFFIX,paywb.com
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN-SUFFIX,perekrestok.com
 DOMAIN-SUFFIX,pixonic.com
 DOMAIN-SUFFIX,pobeda.page
