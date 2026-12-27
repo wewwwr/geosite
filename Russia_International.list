@@ -1,7 +1,7 @@
 # Зеркало международных доменов российского сегмента
 # Источники: V2Fly (category-ru), MetaCubeX, BlackMatrix
-# Обновлено: 2026-12-26 08:01:30 UTC
-# Всего уникальных доменов: 900
+# Обновлено: 2026-12-27 08:02:31 UTC
+# Всего уникальных доменов: 899
 
 # --- Пользовательские домены (Custom) ---
 DOMAIN-SUFFIX,ru
@@ -824,7 +824,6 @@ DOMAIN-SUFFIX,xn----8sbeoy5bze.com
 DOMAIN-SUFFIX,xn--80aqcf7a6do.com
 DOMAIN-SUFFIX,xn--90ab.com
 DOMAIN-SUFFIX,xn--90aifd0az.shop
-DOMAIN-SUFFIX,xn--90aifd0azb.xn--p1acf
 DOMAIN-SUFFIX,xn--b1aechhj6bof8g5a.site
 DOMAIN-SUFFIX,xn--d1abkf4ap.fun
 DOMAIN-SUFFIX,xn--e1adjldbbpv.xn--90ais
