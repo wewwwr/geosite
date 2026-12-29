@@ -1,7 +1,7 @@
 # Зеркало международных доменов российского сегмента
 # Источники: V2Fly (category-ru), MetaCubeX, BlackMatrix
-# Обновлено: 2026-12-28 09:11:31 UTC
-# Всего уникальных доменов: 900
+# Обновлено: 2026-12-29 08:59:35 UTC
+# Всего уникальных доменов: 902
 
 # --- Пользовательские домены (Custom) ---
 DOMAIN-SUFFIX,ru
@@ -389,6 +389,7 @@ DOMAIN-SUFFIX,mail-carrotquest.io
 DOMAIN-SUFFIX,mailicq.org
 DOMAIN-SUFFIX,maritimebank.com
 DOMAIN-SUFFIX,mcs.st
+DOMAIN-SUFFIX,mediascope.net
 DOMAIN-SUFFIX,medrocket.me
 DOMAIN-SUFFIX,medsi.com
 DOMAIN-SUFFIX,medsi.pro
@@ -831,6 +832,7 @@ DOMAIN-SUFFIX,xn--e1adjldbbpv.xn--90ais
 DOMAIN-SUFFIX,xn--h1ao.site
 DOMAIN-SUFFIX,ya.cc
 DOMAIN-SUFFIX,yadi.sk
+DOMAIN-SUFFIX,yadro.com
 DOMAIN-SUFFIX,yads.tech
 DOMAIN-SUFFIX,yandex-ad.cn
 DOMAIN-SUFFIX,yandex-bank.net
