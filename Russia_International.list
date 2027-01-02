@@ -1,7 +1,7 @@
 # Зеркало международных доменов российского сегмента
 # Источники: V2Fly (category-ru), MetaCubeX, BlackMatrix
-# Обновлено: 2027-01-01 09:09:05 UTC
-# Всего уникальных доменов: 902
+# Обновлено: 2027-01-02 08:43:21 UTC
+# Всего уникальных доменов: 903
 
 # --- Пользовательские домены (Custom) ---
 DOMAIN-SUFFIX,ru
@@ -235,6 +235,7 @@ DOMAIN-SUFFIX,gismeteo.by
 DOMAIN-SUFFIX,gismeteo.com
 DOMAIN-SUFFIX,gismeteo.net
 DOMAIN-SUFFIX,gismeteo.st
+DOMAIN-SUFFIX,glinka.app
 DOMAIN-SUFFIX,gogettaxi.org
 DOMAIN-SUFFIX,goicq.org
 DOMAIN-SUFFIX,goodline.info
